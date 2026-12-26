@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
 <title>JIAN Village Mission 2027: Register, Volunteer, Partner</title>
 <meta name="claude:search" content="Landing page for the Jesus In All Nations (JIAN) Village Mission, 18 to 20 March 2027 in Ogun State. Visitors learn about JIAN and The Church Global, register to attend, choose a volunteer team, or partner with the mission. Black and yellow church outreach page.">
 <style>
@@ -60,6 +61,37 @@ footer{padding:28px 0;border-top:8px solid var(--y)}
 footer .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 footer img{height:44px;width:auto}
 .tag{color:var(--y);font-weight:800;letter-spacing:.08em;font-size:13px}
+
+.bar{display:none}
+.facts .card{padding:14px 16px}
+.teams .card small{display:block}
+@media (max-width:700px){
+ body{padding-bottom:84px;font-size:16px}
+ .wrap{padding:0 16px}
+ .top{padding:10px 0}
+ .top img{height:34px}
+ .hero{padding:34px 0 42px}
+ h1{font-size:clamp(40px,14vw,64px)}
+ .lead{font-size:17px}
+ .meta{font-size:15px;margin-bottom:22px}
+ .cta{flex-direction:column}
+ .cta .btn{width:100%}
+ section{padding:38px 0}
+ h2{font-size:25px}
+ .sub{font-size:15px;margin:12px 0 18px}
+ .grid{grid-template-columns:1fr;gap:10px}
+ .grid.facts{grid-template-columns:1fr 1fr}
+ .fact span{font-size:16px}
+ .card{padding:13px 15px}
+ .two{gap:20px}
+ .step{font-size:13px;padding:8px 12px}
+ .bank{padding:14px 16px}
+ .bank div{flex-direction:column;gap:2px;text-align:left}
+ .bank strong{text-align:left}
+ footer .row{flex-direction:column;text-align:center}
+ .bar{display:flex;position:fixed;left:0;right:0;bottom:0;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:#111;border-top:3px solid var(--y);z-index:20}
+ .bar .btn{flex:1;padding:12px 8px;font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -88,7 +120,7 @@ footer img{height:44px;width:auto}
  <div class="wrap">
   <h2>The mission</h2>
   <p class="sub">Believers and mission workers from different states are coming together to bring the Gospel of Jesus Christ to a community and to show Christ’s love in practical ways, and to leave behind people who are followed up, not forgotten.</p>
-  <div class="grid">
+  <div class="grid facts">
    <div class="card fact"><b>When</b><span>18 to 20 March 2027</span></div>
    <div class="card fact"><b>Where</b><span>Ogun State, Sagamu area</span></div>
    <div class="card fact"><b>Format</b><span>Three days, camping-style</span></div>
@@ -146,7 +178,7 @@ footer img{height:44px;width:auto}
  <div class="wrap">
   <h2>Serve on a team</h2>
   <p class="sub">When you register, you can choose the teams you would like to serve in. You can pick more than one.</p>
-  <div class="grid">
+  <div class="grid teams">
    <div class="card"><b>Prayer and Intercession</b><small>Cover the mission in prayer.</small></div>
    <div class="card"><b>Evangelism and Outreach</b><small>Share the Gospel house to house.</small></div>
    <div class="card"><b>Crusade and Programme</b><small>Worship, stage and ushering.</small></div>
@@ -182,11 +214,12 @@ footer img{height:44px;width:auto}
  </div>
 </footer>
 
+<nav class="bar" aria-label="Quick actions"><a class="btn y" id="reg4" href="#" target="_blank" rel="noopener">Register</a><a class="btn o" href="#partner">Partner</a></nav>
 <script>
 var REG_URL="https://tally.so/r/zEeokk";
 var PARTNER_URL="https://tally.so/r/laR1xo";
 var PARTNER={bank:"Moniepoint",accountName:"Akinwemoye Temiloluwa",accountNumber:"5373515837"};
-["reg0","reg1","reg2","reg3"].forEach(function(id){var e=document.getElementById(id);if(e)e.href=REG_URL;});
+["reg0","reg1","reg2","reg3","reg4"].forEach(function(id){var e=document.getElementById(id);if(e)e.href=REG_URL;});
 document.getElementById("par1").href=PARTNER_URL;
 (function(){
  var box=document.getElementById("bank");
