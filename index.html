@@ -177,7 +177,7 @@ footer img{height:44px;width:auto}
 <section class="alt" id="serve">
  <div class="wrap">
   <h2>Serve on a team</h2>
-  <p class="sub">When you register, you can choose the teams you would like to serve in. You can pick more than one.</p>
+  <p class="sub">When you register, you can choose the teams you would like to serve in. You can pick more than one. Can’t travel? <a href="#online" style="color:inherit;font-weight:700">Serve online</a>.</p>
   <div class="grid teams">
    <div class="card"><b>Prayer and Intercession</b><small>Cover the mission in prayer.</small></div>
    <div class="card"><b>Evangelism and Outreach</b><small>Share the Gospel house to house.</small></div>
@@ -188,11 +188,28 @@ footer img{height:44px;width:auto}
    <div class="card"><b>Logistics and Transport</b><small>Move people and equipment.</small></div>
    <div class="card"><b>Camp, Accommodation and Feeding</b><small>Welcome, rooms and meals.</small></div>
    <div class="card"><b>Finance and Resource Mobilisation</b><small>Stewardship and giving.</small></div>
-   <div class="card"><b>Media and Communications</b><small>Photos, video, design and social media.</small></div>
+   <div class="card"><b>Media and Communications</b><small>(graphic designers, videographers and video editors, photographers and photo editors, social media managers, etc.)</small></div>
    <div class="card"><b>Administration and Community Relations</b><small>Records, registration and community links.</small></div>
    <div class="card"><b>Protocol, Security and Safeguarding</b><small>Keep everyone safe and respected.</small></div>
   </div>
   <p style="margin-top:24px"><a class="btn k" id="reg3" href="#" target="_blank" rel="noopener">Register and choose a team</a></p>
+ </div>
+</section>
+
+<section id="online">
+ <div class="wrap">
+  <h2>Can’t come? Serve online</h2>
+  <p class="sub">Many people want to serve but cannot travel. These teams work online, from wherever you are. Please choose only from the teams below.</p>
+  <div class="grid teams">
+   <div class="card"><b>Media and Communications</b><small>Graphic designers, videographers and video editors, photographers and photo editors, social media managers, content writers.</small></div>
+   <div class="card"><b>Follow-up and Discipleship</b><small>Online follow-up messages and calls, with consent.</small></div>
+   <div class="card"><b>Administration</b><small>Records, data entry, registration support and minutes.</small></div>
+   <div class="card"><b>Prayer and Intercession</b><small>Online prayer meetings, prayer calls and prayer lines.</small></div>
+   <div class="card"><b>Online community moderation</b><small>Welcome members and keep our groups active.</small></div>
+   <div class="card"><b>Translation</b><small>Yoruba, Hausa and English.</small></div>
+   <div class="card"><b>Fundraising and partner outreach</b><small>Research and communication only. No handling of money.</small></div>
+  </div>
+  <p style="margin-top:24px"><a class="btn k" id="onl1" href="#" target="_blank" rel="noopener">Volunteer online</a></p>
  </div>
 </section>
 
@@ -218,9 +235,11 @@ footer img{height:44px;width:auto}
 <script>
 var REG_URL="https://tally.so/r/zEeokk";
 var PARTNER_URL="https://tally.so/r/laR1xo";
+var ONLINE_URL="https://tally.so/r/laRodW";
 var PARTNER={bank:"Moniepoint",accountName:"Akinwemoye Temiloluwa",accountNumber:"5373515837"};
 ["reg0","reg1","reg2","reg3","reg4"].forEach(function(id){var e=document.getElementById(id);if(e)e.href=REG_URL;});
 document.getElementById("par1").href=PARTNER_URL;
+document.getElementById("onl1").href=ONLINE_URL;
 (function(){
  var box=document.getElementById("bank");
  if(PARTNER.bank&&PARTNER.accountName&&PARTNER.accountNumber){
